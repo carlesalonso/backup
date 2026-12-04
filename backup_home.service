@@ -1,0 +1,6 @@
+[Unit]
+Description=Backup de /home enviado por scp
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/backup_home.fish
